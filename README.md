@@ -225,7 +225,14 @@ Bahattin Yunus Çetin, Trabzon'un akademik ve teknik ikliminde (Of) yetişmiş, 
 [![GitHub](https://img.shields.io/badge/GitHub-Stratejik_Profil-181717?style=for-the-badge&logo=github)](https://github.com/bahattinyunus)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profesyonel_Ağ-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bahattinyunus/)
 
+<!-- ARAT-DYNAMICS-BRAND -->
+<p align="center">
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AI%20%26%20MACHINE%20LEARNING-7C3AED?style=for-the-badge" alt="AI & Machine Learning" />
+  </a>
+</p>
 
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
 </p>
+<!-- /ARAT-DYNAMICS-BRAND -->
